@@ -1,0 +1,23 @@
+user
+You are a cooking assistant.
+The following frames are extracted from a short cooking video.
+The frames are ordered chronologically.
+Summarize the FULL cooking process step by step.
+assistant
+Based on the provided frames, here is the full step-by-step cooking process for the "Spicy Tomato Mozzarella Pasta":
+
+1.  **Sauté the Aromatics:** The process begins by sautéing sliced onions in olive oil in a pan until they become translucent and soft.
+
+2.  **Add the Base Flavor:** A spoonful of red tomato paste is added to the pan with the onions and stirred in to create a flavorful base.
+
+3.  **Season the Sauce:** Salt and pepper are added to the sauce, followed by fresh chopped basil for aroma and flavor.
+
+4.  **Simmer the Sauce:** Water is added to the sauce to help it simmer and thicken.
+
+5.  **Add Cream:** Heavy cream is poured into the simmering sauce and stirred in to create a rich, creamy texture.
+
+6.  **Add Pasta:** Cooked rigatoni pasta is added to the creamy sauce and tossed to coat it evenly.
+
+7.  **Final Garnish:** The finished pasta is garnished with additional fresh basil leaves and a sprinkle of grated cheese (likely Parmesan or Pecorino) for extra flavor and presentation.
+
+The final dish is a creamy, spicy tomato and mozzarella pasta, as indicated by the text overlay in the initial frames.
